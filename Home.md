@@ -4,7 +4,7 @@
 
 ### Cahier des charges
 
-[Cahier des charges.pdf](https://github.com/user-attachments/files/17325300/Cahier.des.charges.pdf)
+![Cahier des charges.pdf](https://github.com/user-attachments/files/17325300/Cahier.des.charges.pdf)
 
 ### Schéma relationnel (base de données)
 
