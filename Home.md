@@ -12,6 +12,6 @@
 
 ### Maquettes
 
-[Notes_241030_202139.pdf](https://github.com/user-attachments/files/17577894/Notes_241030_202139.pdf)
+[Maquettes.pdf](https://github.com/user-attachments/files/17577894/Notes_241030_202139.pdf)
 
 
