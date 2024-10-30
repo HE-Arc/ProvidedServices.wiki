@@ -1,4 +1,4 @@
-# Bienvenue sur le magnifique wiki de l'application Provided Services.
+# Bienvenue sur le wiki de l'application Provided Services.
 
 ## Analyse / Conception
 
