@@ -8,7 +8,8 @@
 
 ### Schéma relationnel (base de données)
 
-![SchemaRelationnel](https://github.com/user-attachments/assets/d1ad2818-a1d8-4d9b-9064-971214d2613c)
+![SchemaRelationnel](https://github.com/user-attachments/assets/28f82b4f-611e-4bc7-bf39-d88d6bf19f37)
+
 
 ### Maquettes
 
