@@ -15,4 +15,8 @@
 
 [Maquettes.pdf](https://github.com/user-attachments/files/17577894/Notes_241030_202139.pdf)
 
+## Présentation
+
+[Powerpoint](https://github.com/user-attachments/files/18225287/Provided.Services.pptx)
+
 
